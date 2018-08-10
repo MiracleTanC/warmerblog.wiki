@@ -16,3 +16,10 @@ Welcome to the warmerblog wiki!
 ![](http://file.miaoleyan.com/adminhome.png)
 ![](http://file.miaoleyan.com/edit.png)
 ![](http://file.miaoleyan.com/detail3.png)
+## 后续优化
+* 实现权限控制,使多人可用
+* 实现自由配置Es,rabbitMq等使用
+* 实现知识图谱深度检索
+* 实现智能推荐
+* 优化个人简历模块(个人H5简历)
+* 接入智能语音
