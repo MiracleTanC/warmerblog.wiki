@@ -11,3 +11,4 @@ Welcome to the warmerblog wiki!
 ![](http://file.miaoleyan.com/detail2.png)
 ![](http://file.miaoleyan.com/adminhome.png)
 ![](http://file.miaoleyan.com/edit.png)
+![](http://file.miaoleyan.com/detail3.png)
