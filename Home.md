@@ -10,6 +10,7 @@ Welcome to the warmerblog wiki!
 3. 有关编辑器使用七牛云上传图片,请申请七牛云账号(免费有空间40G)
 4. 有啥整不清楚的QQ问吧,后续完善文档 QQ:1130196938
 ## 项目展示
+部分截图如下:
 ![首页](http://file.miaoleyan.com/home.png)
 ![检索](http://file.miaoleyan.com/search.png)
 ![](http://file.miaoleyan.com/detail2.png)
