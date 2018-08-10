@@ -1,0 +1,11 @@
+Welcome to the warmerblog wiki!
+本项目使用springboot2.0 + vue + element-ui开发,前后端不分离
+## 使用
+1.下载代码后请先配置数据库链接等配置项,在application.yml中
+2.安装redis,elasticsearch,rabbitMQ
+## 项目展示
+![首页](http://file.miaoleyan.com/home.png)
+![检索](http://file.miaoleyan.com/search.png)
+![](http://file.miaoleyan.com/detail2.png)
+![](http://file.miaoleyan.com/adminhome.png)
+![](http://file.miaoleyan.com/edit.png)
