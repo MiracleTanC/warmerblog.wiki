@@ -13,7 +13,6 @@ Welcome to the warmerblog wiki!
 ## 项目展示
 部分截图如下:
 ![](http://file.miaoleyan.com/m0.gif)
-![检索](http://file.miaoleyan.com/search.png)
 ![](http://file.miaoleyan.com/detail2.png)
 ![](http://file.miaoleyan.com/adminhome.png)
 ![](http://file.miaoleyan.com/edit.png)
